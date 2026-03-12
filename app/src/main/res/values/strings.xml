@@ -1,0 +1,58 @@
+<resources>
+    <string name="app_name" translatable="false">ECommerce App</string>
+    <string name="first_slide" translatable="false">Choose Your Products</string>
+    <string name="first_slide_desc" translatable="false">Browse a wide variety of items and pick exactly what you need with ease.</string>
+    <string name="second_slide" translatable="false">Fast Delivery</string>
+    <string name="second_slide_desc" translatable="false">Get your orders delivered quickly and reliably right to your doorstep.</string>
+    <string name="third_slide" translatable="false">Good Services</string>
+    <string name="third_slide_desc" translatable="false">Enjoy excellent customer support and hassle-free shopping every time.</string>
+    <string name="hello_blank_fragment" translatable="false">Hello blank fragment</string>
+    <string name="Create_Address" translatable="false">Create Address</string>
+    <string name="name" translatable="false">Name</string>
+    <string name="address_lane" translatable="false">Address Lane</string>
+    <string name="city" translatable="false">City</string>
+    <string name="phone_number" translatable="false">Phone Number</string>
+    <string name="add_address" translatable="false">Add Address</string>
+    <string name="delete_address" translatable="false">Delete Address</string>
+    <string name="continue_to_payment" translatable="false">Continue to payment</string>
+    <string name="total_price" translatable="false">Total : 0 Ksh</string>
+    <string name="buy_now" translatable="false">Buy Now</string>
+    <string name="postal_code" translatable="false">Postal Code</string>
+    <string name="empty_cart" translatable="false">Your cart is empty</string>
+    <string name="continue_shopping" translatable="false">Continue Shopping</string>
+    <string name="product_name" translatable="false">Product Name</string>
+    <string name="rating" translatable="false">4.0</string>
+    <string name="detailed_desc" translatable="false">Microprocessor is a controlling unit of a micro-computer...</string>
+    <string name="price" translatable="false">Price</string>
+    <string name="text" translatable="false">20</string>
+    <string name="add_to_cart" translatable="false">Add To Cart</string>
+    <string name="sign_in" translatable="false">Sign In</string>
+    <string name="email" translatable="false">Email Address</string>
+    <string name="password" translatable="false">Password</string>
+    <string name="account" translatable="false">Do not have an account?</string>
+    <string name="sign_up" translatable="false">Sign Up</string>
+    <string name="greeting_text" translatable="false">Hi Festus Kipyegon</string>
+    <string name="order" translatable="false">My Orders</string>
+    <string name="start" translatable="false">Lets get started</string>
+    <string name="order_successfully" translatable="false">Order placed successfully!</string>
+    <string name="Subtotal" translatable="false">Subtotal</string>
+    <string name="shillings" translatable="false">KES 0</string>
+    <string name="discount" translatable="false">Discount</string>
+    <string name="shipping" translatable="false">Shipping</string>
+    <string name="mpesa" translatable="false">Pay with M-Pesa</string>
+    <string name="have_account" translatable="false">Already have an account?</string>
+    <string name="place" translatable="false">Nairobi Kenya</string>
+    <string name="cart" translatable="false">Cart</string>
+    <string name="category_name" translatable="false">Category Name</string>
+    <string name="see_all" translatable="false">See All</string>
+    <string name="new_product" translatable="false">New Products</string>
+    <string name="new_desc" translatable="false">We provide best product</string>
+    <string name="popular_product" translatable="false">Popular Products</string>
+    <string name="date" translatable="false">Current Date:</string>
+    <string name="quantity" translatable="false">Total Quantity:</string>
+    <string name="delete" translatable="false">Delete item</string>
+    <string name="item_name" translatable="false">Woman T shirt</string>
+    <string name="time" translatable="false">Current Time:</string>
+    <string name="New" translatable="false">New</string>
+
+</resources>

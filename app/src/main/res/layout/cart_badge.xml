@@ -1,0 +1,12 @@
+<TextView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/cart_badge"
+    android:layout_width="20dp"
+    android:layout_height="20dp"
+    android:layout_gravity="top|end"
+    android:background="@drawable/badge_background"
+    android:gravity="center"
+    android:text="@string/text"
+    android:textColor="@android:color/white"
+    android:textSize="12sp"
+    android:visibility="gone"/>

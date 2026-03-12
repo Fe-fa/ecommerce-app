@@ -1,0 +1,26 @@
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/menu_profile"
+        android:title="Profile"
+        android:icon="@drawable/ic_profile"
+        app:showAsAction="always|withText">
+        <menu>
+            <item
+                android:id="@+id/menu_my_orders"
+                android:title="@string/order"
+                android:icon="@drawable/ic_orders" />
+            <item
+                android:id="@+id/menu_logout"
+                android:title="Logout"
+                android:icon="@drawable/ic_baseline_loginout" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/menu_my_cart"
+        android:title="@string/cart"
+        android:icon="@drawable/menu_shopping"
+        android:tooltipText="Cart"
+        app:showAsAction="always|withText"
+        app:actionLayout="@layout/cart_action_view" />
+</menu>
